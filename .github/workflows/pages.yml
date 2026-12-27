@@ -1,0 +1,38 @@
+name: Publicar no GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Montar o site (junta e decodifica os arquivos)
+        run: |
+          mkdir -p _site
+          cp manifest.webmanifest sw.js pwa.js _site/
+          cat index.html.gz.b64* | base64 -d | gunzip > _site/index.html
+          cat three.min.js.gz.b64* | base64 -d | gunzip > _site/three.min.js
+          cat capa.webp.b64* | base64 -d > _site/capa.webp
+          cat icon-192.png.b64* | base64 -d > _site/icon-192.png
+          cat icon-512.png.b64* | base64 -d > _site/icon-512.png
+          ls -la _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
