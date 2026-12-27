@@ -1,15 +1,16 @@
-# Sobrevivência 3D — app instalável (PWA)
+# Sobrevivência Selvagem — app instalável (PWA)
 
-Jogo de sobrevivência em mundo aberto, instalável no Android e no PC,
+Jogo de sobrevivência em mundo aberto (antes Sobrevivência 3D; link e
+repositório mantidos), instalável no Android e no PC,
 funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v40**
+Versão publicada: **v41**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
-- **PC (Chrome/Edge):** abrir o link → ícone de instalar na barra de endereço (ou menu → **Instalar Sobrevivência 3D**).
+- **PC (Chrome/Edge):** abrir o link → ícone de instalar na barra de endereço (ou menu → **Instalar Sobrevivência Selvagem**).
 
 ## Atualização
 Ao abrir com internet, se houver versão nova, aparece **"Atualização disponível"**
