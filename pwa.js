@@ -1,4 +1,4 @@
-// Sobrevivência 3D — registro do service worker, aviso de atualização
+// Sobrevivência Selvagem — registro do service worker, aviso de atualização
 // e botão de instalar. Progresso/recorde ficam no localStorage do jogo
 // e não são apagados em atualização.
 (function () {
