@@ -1,7 +1,7 @@
-// Sobrevivência 3D — service worker v39
+// Sobrevivência 3D — service worker v40
 // Cache completo na primeira abertura (offline depois) e atualização
 // controlada: a versão nova só entra quando o jogador toca em "Atualizar".
-const VERSION = "v39";
+const VERSION = "v40";
 const CACHE = "sobrevivencia-3d-" + VERSION;
 const FILES = ["./", "index.html", "three.min.js", "capa.webp",
   "manifest.webmanifest", "pwa.js", "icon-192.png", "icon-512.png"];
