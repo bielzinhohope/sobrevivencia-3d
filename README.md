@@ -5,7 +5,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v34**
+Versão publicada: **v35**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -22,5 +22,3 @@ com o botão **Atualizar**. Progresso, recorde, gráficos e som são mantidos.
    sem `index.html`, `three.min.js`, `capa.webp` e os ícones `.png` crus:
    eles vão em `.b64`/`.gz.b64` (em partes) e o workflow monta o site.
 4. O GitHub Actions publica no GitHub Pages automaticamente no mesmo link.
-
-Pages ativado (Source: GitHub Actions) em 2026-12-27.
