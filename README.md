@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v61**
+Versão publicada: **v62**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,15 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Modo ADM do dono (v62)
+Entrando com a conta Google do dono do jogo, aparece o botão **ADM**:
+dar itens, encher vida/fome/sede, mudar o horário, criar animais e
+lobos, teleporte e invencibilidade. O painel só existe para a conta
+do dono (reconhecida pelo login do Google, sem senha no jogo); outras
+contas e quem joga sem conta não veem o botão nem usam as ações. O
+que for feito com o ADM não conta para o recorde: ele congela até
+começar um Novo jogo limpo.
 
 ## Fogo aceso na lareira (v61)
 A lareira dentro da cabana fica acesa: chamas animadas, brasas
