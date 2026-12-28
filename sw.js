@@ -1,7 +1,7 @@
-// Sobrevivência Selvagem — service worker v64
+// Sobrevivência Selvagem — service worker v65
 // Cache completo na primeira abertura (offline depois) e atualização
 // controlada: a versão nova só entra quando o jogador toca em "Atualizar".
-const VERSION = "v64";
+const VERSION = "v65";
 const CACHE = "sobrevivencia-3d-" + VERSION;
 const FILES = ["./", "index.html", "three.min.js", "capa.webp",
   "manifest.webmanifest", "pwa.js", "icon-192.png", "icon-512.png"];
