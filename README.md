@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v58**
+Versão publicada: **v59**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,12 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Personagem melhorado (v59)
+Ombros, braços e tronco unidos, corpo arredondado, mãos e botas
+definidas, machado firme na mão, arco preso nas costas quando não
+está em uso e animações de andar/correr/pular/coletar mais suaves.
+Mesma camisa azul e cabelo castanho; nada mais do jogo mudou.
 
 ## Atualização
 Ao abrir com internet, se houver versão nova, aparece **"Atualização disponível"**
