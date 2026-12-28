@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v60**
+Versão publicada: **v61**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,12 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Fogo aceso na lareira (v61)
+A lareira dentro da cabana fica acesa: chamas animadas, brasas
+pulsando, faíscas subindo, fumaça pela chaminé e luz quente
+iluminando o interior de dia e principalmente à noite, sem pesar
+o jogo (menos detalhe no gráfico Leve). Nada mais do jogo mudou.
 
 ## Personagem realista (v60)
 Boneco realista, sem tudo redondo: tronco anatômico com peito e
