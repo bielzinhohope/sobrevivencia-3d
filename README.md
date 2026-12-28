@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v65**
+Versão publicada: **v66**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,17 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Menu ADM maior, em abas, e jogo mais liso (v66)
+O menu ADM do dono agora é uma janela maior e centralizada,
+separada em abas: **Itens, Status, Mundo e Teleporte**. Os itens
+ficam numa grade com botões do mesmo tamanho e a quantidade
+(×1 a ×50) separada no topo da aba. O X fica sempre visível, o
+menu rola com o dedo sem cortar nada e os outros botões do jogo
+somem enquanto ele está aberto. Também ficou mais leve para
+rodar liso no celular: menos chamadas de desenho, Normal com
+resolução e sombra mais leves, sem tirar função nenhuma. Nada
+mais mudou.
 
 ## Cachorro arrumado e botões organizados (v65)
 O cachorro companheiro foi refeito com corpo, pernas e rabo
