@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v63**
+Versão publicada: **v64**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,13 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Cada conta com o seu progresso (v64)
+Cada conta Google tem o próprio progresso, no aparelho e na nuvem:
+entrar com outra conta não abre nem sobrescreve o progresso da sua.
+Jogar sem conta também tem progresso separado. Na primeira abertura
+desta versão, o jogo guarda uma cópia de reserva do progresso que já
+estava no aparelho, antes de separar as contas. Nada mais mudou.
 
 ## Cachorro companheiro (v63)
 Um cachorro aparece perto da sua cabana. Dê 3 carnes (crua ou
