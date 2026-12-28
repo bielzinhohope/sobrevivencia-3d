@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v62**
+Versão publicada: **v63**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,13 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Cachorro companheiro (v63)
+Um cachorro aparece perto da sua cabana. Dê 3 carnes (crua ou
+assada, botão **DAR CARNE**) para ganhar a confiança dele: depois
+ele segue você, late quando tem lobo por perto e ajuda a defender
+mordendo o lobo. Machucado, ele recua para perto da cabana e
+descansa até recuperar — nunca morre de vez. Nada mais mudou.
 
 ## Modo ADM do dono (v62)
 Entrando com a conta Google do dono do jogo, aparece o botão **ADM**:
