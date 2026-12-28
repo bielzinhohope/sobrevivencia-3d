@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v66**
+Versão publicada: **v67**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,13 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Nome e coleira do cachorro (v67)
+Depois que o cachorro vira companheiro, chegue perto dele e toque em
+**NOME E COLEIRA** para dar um nome a ele e escolher a cor da coleira
+(vermelha, azul, verde, dourada, roxa, preta ou rosa). O nome aparece
+sobre a cabeça dele quando você está perto e some de longe. Fica salvo
+na sua conta, no aparelho e na nuvem. Nada mais mudou.
 
 ## Menu ADM maior, em abas, e jogo mais liso (v66)
 O menu ADM do dono agora é uma janela maior e centralizada,
