@@ -6,11 +6,19 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v57**
+Versão publicada: **v58**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
 - **PC (Chrome/Edge):** abrir o link → ícone de instalar na barra de endereço (ou menu → **Instalar Sobrevivência Selvagem**).
+
+## Conta Google e save na nuvem (v58)
+Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
+(Firebase do dono do jogo) para continuar em outro celular ou no PC.
+**Jogar sem conta** continua salvando só no aparelho. Sem internet, o
+jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
+Android o login é o oficial do aparelho (instalar o APK novo); pelo
+link ele abre a janela segura do Google.
 
 ## Atualização
 Ao abrir com internet, se houver versão nova, aparece **"Atualização disponível"**
