@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v68**
+Versão publicada: **v69**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,24 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Armadilhas (v69)
+No menu Criar, faça uma **armadilha** por 4 madeiras + 2 pedras: a
+gaiola com isca monta na sua frente e fica marcada 🪤 no mapa. Dá
+para ter até 5. Afaste-se e espere: coelho e cervo que passarem
+perto podem cair nela. Perto de uma armadilha com caça, toque em
+**RECOLHER CAÇA** para ganhar a carne (coelho 1, cervo 3) e ela
+volta a ficar armada. Com ela vazia, **PEGAR ARMADILHA** recolhe e
+devolve o material. Ela não pega cachorro, cavalo, lobo, urso nem
+você. Fica salvo na sua conta, no aparelho e na nuvem. Nada mais
+mudou.
+
+## Canoa no rio (v68)
+No menu Criar, faça a **canoa** por 15 madeiras: ela aparece na água
+do rio ou do lago mais perto, marcada 🛶 no mapa. Toque em **ENTRAR
+NA CANOA**, reme com o joystick e **DESCER** só encostado na margem.
+Dá para pescar de dentro dela. Fica salva na sua conta, no aparelho
+e na nuvem. Nada mais mudou.
 
 ## Nome e coleira do cachorro (v67)
 Depois que o cachorro vira companheiro, chegue perto dele e toque em
