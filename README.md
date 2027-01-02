@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v70**
+Versão publicada: **v71**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,18 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Minérios na caverna (v71)
+Crie a **picareta de pedra** no menu Criar (3 madeiras + 3 pedras) e
+minere os **veios de ferro** ao redor da caverna de cristais e perto
+de lugares conhecidos (botão **MINERAR FERRO**; sem picareta, ele
+explica o que falta). Com ferro, crie o **machado de ferro** (rende
+6 madeiras por árvore) e a **picareta de ferro** (minera mais
+rápido, rende mais e libera o **ouro**); com ouro, a **picareta
+dourada** minera num golpe só. Veio de **cristal** também dá para
+minerar. Veio esgotado renasce no dia seguinte (ouro e cristal em
+2 dias). Ferro e ouro ficam na mochila e no baú, salvos na sua
+conta, no aparelho e na nuvem. Nada mais mudou.
 
 ## Mapa do tesouro (v70)
 De tempos em tempos você acha um **mapa do tesouro**: o primeiro
