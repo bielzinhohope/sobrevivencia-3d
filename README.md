@@ -6,7 +6,7 @@ funcionando sem internet depois da primeira abertura.
 
 **Link fixo:** https://bielzinhohope.github.io/sobrevivencia-3d/
 
-Versão publicada: **v69**
+Versão publicada: **v70**
 
 ## Como instalar
 - **Android (Chrome):** abrir o link → menu ⋮ → **Instalar app** (ou o botão "📲 Instalar app" no jogo).
@@ -19,6 +19,18 @@ Na tela inicial, **☁️ Entrar com Google** guarda o progresso na nuvem
 jogo abre e joga normal e a nuvem atualiza depois. No aplicativo
 Android o login é o oficial do aparelho (instalar o APK novo); pelo
 link ele abre a janela segura do Google.
+
+## Mapa do tesouro (v70)
+De tempos em tempos você acha um **mapa do tesouro**: o primeiro
+aparece ao jogar esta versão (num Novo jogo, no Dia 2) e, depois de
+desenterrar o baú, um novo vem a cada **3 dias**. Toque no botão
+**🗺️❌ tesouro** embaixo do minimapa para ler a pista de um lugar
+conhecido. O **X vermelho no mapa grande é aproximado** — marca a
+região, não o ponto exato. Procure um **montinho de terra com pedras
+em círculo**; bem perto, o X aparece também no minimapa. Toque em
+**⛏️ CAVAR** para desenterrar o baú com cristais e itens úteis. Se a
+mochila estiver cheia, o baú continua lá esperando você voltar.
+Fica salvo na sua conta, no aparelho e na nuvem. Nada mais mudou.
 
 ## Armadilhas (v69)
 No menu Criar, faça uma **armadilha** por 4 madeiras + 2 pedras: a
